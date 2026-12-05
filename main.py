@@ -1,5 +1,6 @@
 ﻿from pathlib import Path
 
+
 ENTRY_TEXT = "One star. The human types during my nap, moves my sunny spot, and calls it 'work'. The lap is adequate. Would not recommend."
 OUTPUT_PATH = Path("/output/entry.txt")
 
